@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "sessionStart": [
+      {
+        "description": "Load Superpowers foundational skills on session start",
+        "command": "echo 'Superpowers initialized. Use /brainstorm, /write-plan, or /execute-plan to get started.'"
+      }
+    ]
+  }
+}

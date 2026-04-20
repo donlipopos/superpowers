@@ -104,6 +104,8 @@ copilot plugin marketplace add obra/superpowers-marketplace
 copilot plugin install superpowers@superpowers-marketplace
 ```
 
+**Detailed docs:** [docs/README.github-copilot-cli.md](docs/README.github-copilot-cli.md)
+
 ### Gemini CLI
 
 ```bash
