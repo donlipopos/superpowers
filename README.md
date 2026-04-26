@@ -87,6 +87,12 @@ In Cursor Agent chat, install from marketplace:
 
 or search for "superpowers" in the plugin marketplace.
 
+### Windsurf (Cascade Agent)
+
+Windsurf integration is supported via a setup script that injects Superpowers instructions into your global or local rules.
+
+**Detailed docs:** [docs/README.windsurf.md](docs/README.windsurf.md)
+
 ### OpenCode
 
 Tell OpenCode:
