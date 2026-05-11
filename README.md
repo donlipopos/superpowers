@@ -124,6 +124,10 @@ To update:
 gemini extensions update superpowers
 ```
 
+### Kiro
+
+**Detailed docs:** [docs/README.kiro.md](docs/README.kiro.md)
+
 ## The Basic Workflow
 
 1. **brainstorming** - Activates before writing code. Refines rough ideas through questions, explores alternatives, presents design in sections for validation. Saves design document.
